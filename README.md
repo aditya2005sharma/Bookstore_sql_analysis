@@ -7,7 +7,7 @@ A small online bookstore wants to know what sells, who buys, and what to restock
 I built the base database and first queries while following a guided SQL tutorial, then extended the analysis with my own questions.
 
 ## Tables
-![Table diagram](erd.png)
+![Table diagram](ERD.PNG)
 
 | Table | Purpose |
 |---|---|
