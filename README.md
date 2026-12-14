@@ -25,15 +25,15 @@ One customer can place many orders, and one book can appear in many orders.
 - Which books are running low on stock?
 
 ## Key findings
-- **Revenue:** Romance was the top genre with 17% of total revenue of $75628.
-- **Customers:** 139 customers placed 2 or more orders; the top customer spent $1398.
+- **Revenue:** Romance was the top genre with 17% of the $75,628 total revenue.
+- **Customers:** 139 customers placed 2 or more orders; the top customer spent $1,398.
 - **Stock:** 10 books have fewer than 2 copies left after orders.
 
 ## Recommendations
-1. Keep [top genre/books] well stocked.
-2. Reorder low-stock books first.
-3. Offer a discount or promotion on [books never ordered].
-
+1. Keep Romance titles, the top genre at 17% of revenue, well stocked.
+2. Reorder the 10 books with fewer than 2 copies left first.
+3. Reward or re-engage the 139 repeat customers with offers, since they already buy repeatedly.
+   
 ## Skills used
 SQL (PostgreSQL), joins, subqueries, GROUP BY / HAVING, CASE, CTEs, window functions.
 
